@@ -1,4 +1,4 @@
-const assetVersion = "20260719-3";
+const assetVersion = "20260719-4";
 
 const photos = [
   { file: "photo-01.jpg", width: 720, height: 710 },
@@ -14,15 +14,23 @@ const photos = [
   { file: "photo-11.jpg", width: 540, height: 720 },
   { file: "photo-12.jpg", width: 1280, height: 960 },
   { file: "photo-13.jpg", width: 960, height: 1280 },
+  { file: "photo-14.jpg", width: 540, height: 720 },
+  { file: "photo-15.jpg", width: 540, height: 720 },
+  { file: "photo-16.jpg", width: 540, height: 720 },
+  { file: "photo-17.jpg", width: 540, height: 720 },
+  { file: "photo-18.jpg", width: 540, height: 720 },
+  { file: "photo-19.jpg", width: 496, height: 720 },
+  { file: "photo-20.jpg", width: 540, height: 720 },
+  { file: "photo-21.jpg", width: 595, height: 720 },
 ];
 
 const heroPhotoFiles = [
-  "photo-12.jpg",
-  "photo-13.jpg",
-  "photo-03.jpg",
-  "photo-08.jpg",
-  "photo-10.jpg",
-  "photo-01.jpg",
+  "photo-15.jpg",
+  "photo-16.jpg",
+  "photo-17.jpg",
+  "photo-18.jpg",
+  "photo-19.jpg",
+  "photo-21.jpg",
 ];
 
 const gallery = document.getElementById("gallery");
