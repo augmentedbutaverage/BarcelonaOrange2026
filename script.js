@@ -1,4 +1,4 @@
-const assetVersion = "20260719-2";
+const assetVersion = "20260719-3";
 
 const photos = [
   { file: "photo-01.jpg", width: 720, height: 710 },
@@ -13,6 +13,7 @@ const photos = [
   { file: "photo-10.jpg", width: 540, height: 720 },
   { file: "photo-11.jpg", width: 540, height: 720 },
   { file: "photo-12.jpg", width: 1280, height: 960 },
+  { file: "photo-13.jpg", width: 960, height: 1280 },
 ];
 
 const gallery = document.getElementById("gallery");
