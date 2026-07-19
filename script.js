@@ -1,4 +1,4 @@
-const assetVersion = "20260719-4";
+const assetVersion = "20260719-5";
 
 const photos = [
   { file: "photo-01.jpg", width: 720, height: 710 },
@@ -104,6 +104,7 @@ function renderHeroCollage() {
       const displayIndex = String(index + 1).padStart(2, "0");
       return `
         <div class="hero-collage-tile hero-collage-tile-${index + 1}">
+          <span class="hero-collage-index">${displayIndex}</span>
           <img
             src="${imagePath}"
             alt="Barcelona Orange cover photo ${displayIndex}"

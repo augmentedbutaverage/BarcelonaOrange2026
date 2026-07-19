@@ -144,6 +144,20 @@ img {
   pointer-events: none;
 }
 
+.hero-collage-index {
+  position: absolute;
+  inset: 14px auto auto 14px;
+  z-index: 2;
+  padding: 7px 10px;
+  border-radius: 999px;
+  background: rgba(43, 17, 8, 0.82);
+  border: 1px solid rgba(255, 220, 184, 0.16);
+  backdrop-filter: blur(10px);
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: #fff6e5;
+}
+
 .hero-collage-tile img {
   width: 100%;
   height: 100%;
@@ -344,49 +358,56 @@ img {
 }
 
 .lightbox-slide-image.is-exiting.to-left {
-  opacity: 0.75;
-  transform: translateX(-18%);
+  opacity: 0.72;
+  transform: translateX(-100%);
 }
 
 .lightbox-slide-image.is-exiting.to-right {
-  opacity: 0.75;
-  transform: translateX(18%);
+  opacity: 0.72;
+  transform: translateX(100%);
 }
 
 #lightboxCaption {
-  color: var(--muted);
+  padding: 0 18px;
+  color: rgba(242, 245, 247, 0.82);
   text-align: center;
-  font-size: 0.95rem;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
 }
 
 .icon-button,
 .nav-button {
   display: grid;
   place-items: center;
-  width: 48px;
-  height: 48px;
-  border: 0;
-  border-radius: 999px;
-  color: var(--text);
-  background: rgba(255, 245, 235, 0.1);
   cursor: pointer;
+  color: #f8fbff;
+  background: rgba(255, 255, 255, 0.12);
   backdrop-filter: blur(14px);
+  transition: transform 160ms ease, background 160ms ease;
+  border: 0;
 }
 
 .icon-button:hover,
 .icon-button:focus-visible,
 .nav-button:hover,
 .nav-button:focus-visible {
-  background: rgba(255, 245, 235, 0.18);
+  transform: scale(1.03);
+  background: rgba(255, 255, 255, 0.2);
 }
 
 .close-button {
-  font-size: 1.6rem;
+  width: 48px;
+  height: 48px;
+  border-radius: 999px;
+  font-size: 1.7rem;
 }
 
 .nav-button {
-  justify-self: center;
+  width: 46px;
+  height: 74px;
+  border-radius: 999px;
+  margin: 0 auto;
   font-size: 2rem;
 }
 
