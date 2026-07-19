@@ -16,7 +16,17 @@ const photos = [
   { file: "photo-13.jpg", width: 960, height: 1280 },
 ];
 
+const heroPhotoFiles = [
+  "photo-12.jpg",
+  "photo-13.jpg",
+  "photo-03.jpg",
+  "photo-08.jpg",
+  "photo-10.jpg",
+  "photo-01.jpg",
+];
+
 const gallery = document.getElementById("gallery");
+const heroCollage = document.getElementById("heroCollage");
 const lightbox = document.getElementById("lightbox");
 let activeLightboxImage = document.getElementById("lightboxImage");
 let incomingLightboxImage = document.getElementById("lightboxImageIncoming");
@@ -73,6 +83,34 @@ function renderGallery() {
     .join("");
 
   gallery.innerHTML = markup;
+}
+
+function renderHeroCollage() {
+  const heroPhotos = heroPhotoFiles
+    .map((file) => photos.find((photo) => photo.file === file))
+    .filter(Boolean);
+
+  const markup = heroPhotos
+    .map((photo, index) => {
+      const imagePath = `assets/images/thumb/${photo.file}?v=${assetVersion}`;
+      const displayIndex = String(index + 1).padStart(2, "0");
+      return `
+        <div class="hero-collage-tile hero-collage-tile-${index + 1}">
+          <img
+            src="${imagePath}"
+            alt="Barcelona Orange cover photo ${displayIndex}"
+            decoding="async"
+            loading="eager"
+            fetchpriority="${index === 0 ? "high" : "auto"}"
+            width="${photo.width}"
+            height="${photo.height}"
+          />
+        </div>
+      `;
+    })
+    .join("");
+
+  heroCollage.innerHTML = markup;
 }
 
 function setLightboxImage(imageElement, index) {
@@ -272,4 +310,5 @@ document.addEventListener("keydown", (event) => {
   }
 });
 
+renderHeroCollage();
 renderGallery();
